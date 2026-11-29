@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.28.8
+
+- README corrections from the independent review: "محرك نقي" read as a literal
+  translation of "pure engine" and is now "محرك مستقل عن الواجهة"; "مراجَع"
+  could be read as reviewed by a teacher and now says reviewed independently,
+  with no subject teacher's signature; "التوقيع البشري" is now "توقيع معلم
+  المادة"; the browser-grading warning was repeated in two sections and is
+  stated once; the CI line still said Node 20 and 22.
+
 ## 0.28.7
 
 - README completed for a reviewer who has never seen the repository: a link to
