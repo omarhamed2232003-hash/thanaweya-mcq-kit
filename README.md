@@ -168,3 +168,5 @@ equation are listed in the test with the reason they are excluded.
 - The bank has been through mechanical checks and two independent reviews (science and wording), but not a Ministry of Education textbook check.
 - The sample content is not curriculum-aligned and is not presented as official material.
 - The engine is general; the demo UI is a demonstration, not a product.
+
+Also by the same author: [Mr. P](https://mr-p.pages.dev), a live Arabic multiple-choice practice site for Egyptian secondary school students.
